@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-14T16:55:52.498Z",
+  "timestamp": "2026-12-15T21:15:50.878Z",
   "version": "1.0.0",
   "countries": 250,
-  "ipRanges": 284607,
-  "dataSize": "45.40MB",
-  "fileSize": "45.40MB",
+  "ipRanges": 291644,
+  "dataSize": "46.52MB",
+  "fileSize": "46.52MB",
   "generatedFiles": [
     "combined-geo-ip-data.json",
     "combined-geo-ip-data.min.json",
