@@ -1,24 +1,24 @@
 {
-  "timestamp": "2026-12-22T08:32:50.172Z",
+  "timestamp": "2026-12-23T08:24:09.223Z",
   "summary": {
     "totalSamples": 50,
-    "correctCount": 43,
-    "incorrectCount": 7,
+    "correctCount": 44,
+    "incorrectCount": 6,
     "errorCount": 0,
-    "accuracyRate": 0.86,
-    "averageConfidence": 0.85
+    "accuracyRate": 0.88,
+    "averageConfidence": 0.82
   },
   "providerStats": {
-    "db-ip.com": {
-      "successRate": 1,
-      "accuracyRate": 0.84,
-      "responseTime": 0
-    },
     "ip-api.com": {
       "successRate": 1,
-      "accuracyRate": 0.86,
+      "accuracyRate": 0.82,
+      "responseTime": 0
+    },
+    "geojs.io": {
+      "successRate": 1,
+      "accuracyRate": 0.82,
       "responseTime": 0
     }
   },
-  "errorCount": 7
+  "errorCount": 6
 }
