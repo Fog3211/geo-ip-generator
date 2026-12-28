@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "1.0.0",
-    "generatedAt": "2026-12-27T08:13:35.090Z",
+    "generatedAt": "2026-12-28T09:22:34.885Z",
     "countries": 250,
     "ipRanges": 291644,
     "dataSize": "46.52MB"
@@ -1738728,7 +1738728,7 @@
       "continent": "Europe",
       "region": "Southern Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.56.112.0",
