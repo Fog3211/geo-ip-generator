@@ -1,24 +1,24 @@
 {
-  "timestamp": "2026-12-28T09:25:30.645Z",
+  "timestamp": "2026-12-28T11:08:24.065Z",
   "summary": {
-    "totalSamples": 50,
-    "correctCount": 42,
-    "incorrectCount": 8,
+    "totalSamples": 100,
+    "correctCount": 83,
+    "incorrectCount": 17,
     "errorCount": 0,
-    "accuracyRate": 0.84,
-    "averageConfidence": 0.82
+    "accuracyRate": 0.83,
+    "averageConfidence": 0.83
   },
   "providerStats": {
     "db-ip.com": {
       "successRate": 1,
-      "accuracyRate": 0.82,
+      "accuracyRate": 0.83,
       "responseTime": 0
     },
     "ip-api.com": {
-      "successRate": 1,
-      "accuracyRate": 0.82,
+      "successRate": 0,
+      "accuracyRate": 0,
       "responseTime": 0
     }
   },
-  "errorCount": 8
+  "errorCount": 17
 }
