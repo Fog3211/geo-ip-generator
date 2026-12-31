@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "1.0.0",
-    "generatedAt": "2026-12-30T09:00:26.769Z",
+    "generatedAt": "2026-12-31T08:58:44.489Z",
     "countries": 250,
     "ipRanges": 291644,
     "dataSize": "46.52MB"
@@ -15,7 +15,7 @@
       "continent": "Asia",
       "region": "Southern Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "23.88.192.0",
@@ -873,7 +873,7 @@
       "continent": "Europe",
       "region": "Southeast Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "5.206.232.0",
@@ -2673,7 +2673,7 @@
       "continent": "Africa",
       "region": "Northern Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "41.96.0.0",
@@ -3189,7 +3189,7 @@
       "continent": "Europe",
       "region": "Southern Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.152.216.0",
@@ -3585,7 +3585,7 @@
       "continent": "Africa",
       "region": "Middle Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "38.17.72.0",
@@ -4928,7 +4928,7 @@
       "continent": "Americas",
       "region": "Caribbean",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "23.132.144.0",
@@ -5294,7 +5294,7 @@
       "continent": "Americas",
       "region": "South America",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.178.48.0",
@@ -17474,7 +17474,7 @@
       "continent": "Asia",
       "region": "Western Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.17.249.0",
@@ -19226,7 +19226,7 @@
       "continent": "Oceania",
       "region": "Australia and New Zealand",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.0.0.0",
@@ -73490,7 +73490,7 @@
       "continent": "Europe",
       "region": "Central Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.16.16.0",
@@ -88850,7 +88850,7 @@
       "continent": "Asia",
       "region": "Western Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "5.44.32.0",
@@ -90470,7 +90470,7 @@
       "continent": "Americas",
       "region": "Caribbean",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "23.128.212.0",
@@ -90866,7 +90866,7 @@
       "continent": "Asia",
       "region": "Western Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.178.16.0",
@@ -91886,7 +91886,7 @@
       "continent": "Asia",
       "region": "Southern Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "5.62.49.0",
@@ -104924,7 +104924,7 @@
       "continent": "Americas",
       "region": "Caribbean",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "23.236.0.0",
@@ -105410,7 +105410,7 @@
       "continent": "Europe",
       "region": "Eastern Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "5.44.44.0",
@@ -106862,7 +106862,7 @@
       "continent": "Europe",
       "region": "Western Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.16.3.0",
@@ -135968,7 +135968,7 @@
       "continent": "Americas",
       "region": "Central America",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "31.220.0.0",
@@ -136520,7 +136520,7 @@
       "continent": "Africa",
       "region": "Western Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "41.74.0.0",
@@ -137210,7 +137210,7 @@
       "continent": "Asia",
       "region": "Southern Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "5.182.196.0",
@@ -137558,7 +137558,7 @@
       "continent": "Americas",
       "region": "South America",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "34.100.4.0",
@@ -138578,7 +138578,7 @@
       "continent": "Europe",
       "region": "Southeast Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "5.43.64.0",
@@ -139934,7 +139934,7 @@
       "continent": "Africa",
       "region": "Southern Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "9.170.72.0",
@@ -140527,7 +140527,7 @@
       "continent": "Americas",
       "region": "South America",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.178.32.0",
@@ -176233,7 +176233,7 @@
       "continent": "Asia",
       "region": "South-Eastern Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "5.62.18.0",
@@ -176581,7 +176581,7 @@
       "continent": "Europe",
       "region": "Southeast Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.20.45.0",
@@ -185533,7 +185533,7 @@
       "continent": "Africa",
       "region": "Western Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "9.170.46.0",
@@ -185983,7 +185983,7 @@
       "continent": "Africa",
       "region": "Eastern Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.18.11.0",
@@ -186133,7 +186133,7 @@
       "continent": "Asia",
       "region": "South-Eastern Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.32.252.0",
@@ -188377,7 +188377,7 @@
       "continent": "Africa",
       "region": "Middle Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.16.134.0",
@@ -188857,7 +188857,7 @@
       "continent": "Americas",
       "region": "North America",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.178.26.0",
@@ -251023,7 +251023,7 @@
       "continent": "Africa",
       "region": "Western Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "38.41.80.0",
@@ -251761,7 +251761,7 @@
       "continent": "Africa",
       "region": "Middle Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "41.78.120.0",
@@ -251845,7 +251845,7 @@
       "continent": "Africa",
       "region": "Middle Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "41.180.149.0",
@@ -252061,7 +252061,7 @@
       "continent": "Americas",
       "region": "South America",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.179.102.0",
@@ -258943,7 +258943,7 @@
       "continent": "Asia",
       "region": "Eastern Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.2.0.0",
@@ -286158,7 +286158,7 @@
       "continent": "Americas",
       "region": "South America",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.19.162.0",
@@ -293886,7 +293886,7 @@
       "continent": "Africa",
       "region": "Eastern Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "41.180.150.0",
@@ -293994,7 +293994,7 @@
       "continent": "Africa",
       "region": "Middle Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "9.170.144.0",
@@ -294264,7 +294264,7 @@
       "continent": "Americas",
       "region": "Central America",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "8.242.196.0",
@@ -296442,7 +296442,7 @@
       "continent": "Europe",
       "region": "Southeast Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.58.32.0",
@@ -299148,7 +299148,7 @@
       "continent": "Americas",
       "region": "Caribbean",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "57.74.110.0",
@@ -299712,7 +299712,7 @@
       "continent": "Europe",
       "region": "Southern Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.56.173.0",
@@ -302454,7 +302454,7 @@
       "continent": "Europe",
       "region": "Central Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.16.2.0",
@@ -314988,7 +314988,7 @@
       "continent": "Africa",
       "region": "Middle Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "5.175.77.0",
@@ -315858,7 +315858,7 @@
       "continent": "Europe",
       "region": "Northern Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.16.63.0",
@@ -327444,7 +327444,7 @@
       "continent": "Africa",
       "region": "Eastern Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "9.170.88.0",
@@ -327618,7 +327618,7 @@
       "continent": "Americas",
       "region": "Caribbean",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "23.186.240.0",
@@ -327786,7 +327786,7 @@
       "continent": "Americas",
       "region": "Caribbean",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.152.6.0",
@@ -330714,7 +330714,7 @@
       "continent": "Americas",
       "region": "South America",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.152.36.0",
@@ -333618,7 +333618,7 @@
       "continent": "Africa",
       "region": "Northern Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.21.128.0",
@@ -335598,7 +335598,7 @@
       "continent": "Americas",
       "region": "Central America",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.152.200.0",
@@ -336612,7 +336612,7 @@
       "continent": "Africa",
       "region": "Middle Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "41.79.48.0",
@@ -336756,7 +336756,7 @@
       "continent": "Africa",
       "region": "Eastern Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "57.82.120.0",
@@ -336792,7 +336792,7 @@
       "continent": "Europe",
       "region": "Northern Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.26.129.0",
@@ -341472,7 +341472,7 @@
       "continent": "Africa",
       "region": "Southern Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "9.170.66.0",
@@ -341694,7 +341694,7 @@
       "continent": "Africa",
       "region": "Eastern Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "9.170.98.0",
@@ -342096,7 +342096,7 @@
       "continent": "Oceania",
       "region": "Melanesia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "14.137.38.0",
@@ -342420,7 +342420,7 @@
       "continent": "Europe",
       "region": "Northern Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.16.171.0",
@@ -356502,7 +356502,7 @@
       "continent": "Europe",
       "region": "Western Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.178.90.0",
@@ -417706,7 +417706,7 @@
       "continent": "Africa",
       "region": "Middle Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "41.78.240.0",
@@ -417922,7 +417922,7 @@
       "continent": "Africa",
       "region": "Western Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "41.76.8.0",
@@ -418162,7 +418162,7 @@
       "continent": "Asia",
       "region": "Western Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.57.60.0",
@@ -420484,7 +420484,7 @@
       "continent": "Europe",
       "region": "Western Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.178.10.0",
@@ -526966,7 +526966,7 @@
       "continent": "Africa",
       "region": "Western Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.16.77.0",
@@ -528610,7 +528610,7 @@
       "continent": "Europe",
       "region": "Southern Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.16.19.0",
@@ -533452,7 +533452,7 @@
       "continent": "Americas",
       "region": "Caribbean",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "23.128.4.0",
@@ -534556,7 +534556,7 @@
       "continent": "Americas",
       "region": "Central America",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.152.0.0",
@@ -536542,7 +536542,7 @@
       "continent": "Africa",
       "region": "Western Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "9.170.230.0",
@@ -536758,7 +536758,7 @@
       "continent": "Africa",
       "region": "Western Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "57.82.162.0",
@@ -536830,7 +536830,7 @@
       "continent": "Americas",
       "region": "South America",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "45.11.243.0",
@@ -536974,7 +536974,7 @@
       "continent": "Americas",
       "region": "Caribbean",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "9.170.70.0",
@@ -537213,7 +537213,7 @@
       "continent": "Americas",
       "region": "Central America",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "9.170.74.0",
@@ -583618,7 +583618,7 @@
       "continent": "Europe",
       "region": "Central Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.26.165.0",
@@ -589222,7 +589222,7 @@
       "continent": "Europe",
       "region": "Northern Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.56.243.0",
@@ -590602,7 +590602,7 @@
       "continent": "Asia",
       "region": "Southern Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.6.0.0",
@@ -642328,7 +642328,7 @@
       "continent": "Asia",
       "region": "South-Eastern Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.178.19.0",
@@ -672970,7 +672970,7 @@
       "continent": "Asia",
       "region": "Southern Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.57.3.0",
@@ -683062,7 +683062,7 @@
       "continent": "Asia",
       "region": "Western Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.56.36.0",
@@ -685498,7 +685498,7 @@
       "continent": "Europe",
       "region": "Northern Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.178.7.0",
@@ -700066,7 +700066,7 @@
       "continent": "Asia",
       "region": "Western Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.178.25.0",
@@ -708658,7 +708658,7 @@
       "continent": "Europe",
       "region": "Southern Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.178.17.0",
@@ -741184,7 +741184,7 @@
       "continent": "Africa",
       "region": "Western Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "38.230.128.0",
@@ -742720,7 +742720,7 @@
       "continent": "Americas",
       "region": "Caribbean",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "9.170.64.0",
@@ -743398,7 +743398,7 @@
       "continent": "Asia",
       "region": "Eastern Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "13.107.0.0",
@@ -786551,7 +786551,7 @@
       "continent": "Asia",
       "region": "Western Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.179.93.0",
@@ -787691,7 +787691,7 @@
       "continent": "Asia",
       "region": "Central Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.27.130.0",
@@ -794249,7 +794249,7 @@
       "continent": "Africa",
       "region": "Eastern Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.17.161.0",
@@ -798059,7 +798059,7 @@
       "continent": "Oceania",
       "region": "Micronesia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "57.70.184.0",
@@ -798160,7 +798160,7 @@
       "continent": "Asia",
       "region": "Western Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "5.182.132.0",
@@ -799384,7 +799384,7 @@
       "continent": "Asia",
       "region": "Central Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "5.57.8.0",
@@ -800518,7 +800518,7 @@
       "continent": "Asia",
       "region": "South-Eastern Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "5.62.16.0",
@@ -801064,7 +801064,7 @@
       "continent": "Europe",
       "region": "Northern Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.26.88.0",
@@ -805846,7 +805846,7 @@
       "continent": "Asia",
       "region": "Western Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "5.8.128.0",
@@ -807646,7 +807646,7 @@
       "continent": "Africa",
       "region": "Southern Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "41.76.16.0",
@@ -807838,7 +807838,7 @@
       "continent": "Africa",
       "region": "Western Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "41.57.80.0",
@@ -808090,7 +808090,7 @@
       "continent": "Africa",
       "region": "Northern Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "5.63.0.0",
@@ -808708,7 +808708,7 @@
       "continent": "Europe",
       "region": "Western Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "5.34.248.0",
@@ -809326,7 +809326,7 @@
       "continent": "Europe",
       "region": "Northern Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.24.160.0",
@@ -814924,7 +814924,7 @@
       "continent": "Europe",
       "region": "Western Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.18.250.0",
@@ -819047,7 +819047,7 @@
       "continent": "Africa",
       "region": "Eastern Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "41.63.128.0",
@@ -819305,7 +819305,7 @@
       "continent": "Africa",
       "region": "Eastern Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "41.70.0.0",
@@ -819731,7 +819731,7 @@
       "continent": "Asia",
       "region": "South-Eastern Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.9.0.0",
@@ -830345,7 +830345,7 @@
       "continent": "Asia",
       "region": "Southern Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "27.114.128.0",
@@ -830723,7 +830723,7 @@
       "continent": "Africa",
       "region": "Western Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "41.73.96.0",
@@ -830975,7 +830975,7 @@
       "continent": "Europe",
       "region": "Southern Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.59.131.0",
@@ -832013,7 +832013,7 @@
       "continent": "Oceania",
       "region": "Micronesia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "31.76.108.0",
@@ -832565,7 +832565,7 @@
       "continent": "Africa",
       "region": "Western Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "41.138.128.0",
@@ -832763,7 +832763,7 @@
       "continent": "Africa",
       "region": "Eastern Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "41.76.40.0",
@@ -833903,7 +833903,7 @@
       "continent": "Americas",
       "region": "North America",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.178.29.0",
@@ -846827,7 +846827,7 @@
       "continent": "Oceania",
       "region": "Micronesia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "14.1.90.0",
@@ -846905,7 +846905,7 @@
       "continent": "Europe",
       "region": "Eastern Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.56.2.0",
@@ -849749,7 +849749,7 @@
       "continent": "Europe",
       "region": "Western Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "9.246.88.0",
@@ -850151,7 +850151,7 @@
       "continent": "Asia",
       "region": "Eastern Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "14.1.124.0",
@@ -851135,7 +851135,7 @@
       "continent": "Europe",
       "region": "Southeast Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "31.204.192.0",
@@ -851741,7 +851741,7 @@
       "continent": "Africa",
       "region": "Northern Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "9.161.184.0",
@@ -852809,7 +852809,7 @@
       "continent": "Africa",
       "region": "Eastern Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "5.252.185.0",
@@ -853463,7 +853463,7 @@
       "continent": "Asia",
       "region": "South-Eastern Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "23.199.72.0",
@@ -855443,7 +855443,7 @@
       "continent": "Africa",
       "region": "Southern Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "41.63.192.0",
@@ -855935,7 +855935,7 @@
       "continent": "Oceania",
       "region": "Micronesia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "43.230.6.0",
@@ -856001,7 +856001,7 @@
       "continent": "Asia",
       "region": "Southern Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "5.62.24.0",
@@ -857933,7 +857933,7 @@
       "continent": "Europe",
       "region": "Western Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.118.32.0",
@@ -936833,7 +936833,7 @@
       "continent": "Oceania",
       "region": "Australia and New Zealand",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.178.27.0",
@@ -946637,7 +946637,7 @@
       "continent": "Americas",
       "region": "Central America",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "38.226.160.0",
@@ -947159,7 +947159,7 @@
       "continent": "Africa",
       "region": "Western Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "9.170.56.0",
@@ -947327,7 +947327,7 @@
       "continent": "Africa",
       "region": "Western Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.18.12.0",
@@ -950855,7 +950855,7 @@
       "continent": "Asia",
       "region": "Eastern Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "57.73.214.0",
@@ -950885,7 +950885,7 @@
       "continent": "Europe",
       "region": "Southeast Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "5.32.176.0",
@@ -951857,7 +951857,7 @@
       "continent": "Europe",
       "region": "Northern Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.18.172.0",
@@ -963167,7 +963167,7 @@
       "continent": "Asia",
       "region": "Western Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.18.160.0",
@@ -964367,7 +964367,7 @@
       "continent": "Asia",
       "region": "Southern Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.27.72.0",
@@ -970451,7 +970451,7 @@
       "continent": "Oceania",
       "region": "Micronesia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "45.11.240.0",
@@ -972053,7 +972053,7 @@
       "continent": "Americas",
       "region": "Central America",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.152.252.0",
@@ -973901,7 +973901,7 @@
       "continent": "Oceania",
       "region": "Melanesia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "14.1.80.0",
@@ -974537,7 +974537,7 @@
       "continent": "Americas",
       "region": "South America",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.152.248.0",
@@ -976097,7 +976097,7 @@
       "continent": "Americas",
       "region": "South America",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.23.232.0",
@@ -980309,7 +980309,7 @@
       "continent": "Asia",
       "region": "South-Eastern Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.37.0.0",
@@ -989927,7 +989927,7 @@
       "continent": "Europe",
       "region": "Central Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.16.172.0",
@@ -1023593,7 +1023593,7 @@
       "continent": "Europe",
       "region": "Southern Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.16.57.0",
@@ -1031015,7 +1031015,7 @@
       "continent": "Asia",
       "region": "Western Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.23.168.0",
@@ -1032251,7 +1032251,7 @@
       "continent": "Europe",
       "region": "Southeast Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.17.116.0",
@@ -1047437,7 +1047437,7 @@
       "continent": "Europe",
       "region": "Eastern Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.16.20.0",
@@ -1105643,7 +1105643,7 @@
       "continent": "Africa",
       "region": "Eastern Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "41.74.160.0",
@@ -1106447,7 +1106447,7 @@
       "continent": "Americas",
       "region": "Caribbean",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "23.131.208.0",
@@ -1106741,7 +1106741,7 @@
       "continent": "Americas",
       "region": "Caribbean",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "24.92.144.0",
@@ -1107275,7 +1107275,7 @@
       "continent": "Americas",
       "region": "Caribbean",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "23.170.80.0",
@@ -1107503,7 +1107503,7 @@
       "continent": "Oceania",
       "region": "Polynesia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "43.241.164.0",
@@ -1107671,7 +1107671,7 @@
       "continent": "Europe",
       "region": "Southern Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "5.183.163.0",
@@ -1107887,7 +1107887,7 @@
       "continent": "Asia",
       "region": "Western Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.179.101.0",
@@ -1114343,7 +1114343,7 @@
       "continent": "Africa",
       "region": "Western Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "41.82.0.0",
@@ -1114697,7 +1114697,7 @@
       "continent": "Europe",
       "region": "Southeast Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "5.22.159.0",
@@ -1118579,7 +1118579,7 @@
       "continent": "Africa",
       "region": "Eastern Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.56.10.0",
@@ -1121579,7 +1121579,7 @@
       "continent": "Africa",
       "region": "Western Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "41.78.84.0",
@@ -1121951,7 +1121951,7 @@
       "continent": "Asia",
       "region": "South-Eastern Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.21.224.0",
@@ -1160177,7 +1160177,7 @@
       "continent": "Europe",
       "region": "Central Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.57.64.0",
@@ -1163705,7 +1163705,7 @@
       "continent": "Europe",
       "region": "Central Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.58.97.0",
@@ -1167455,7 +1167455,7 @@
       "continent": "Oceania",
       "region": "Melanesia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "14.137.34.0",
@@ -1167575,7 +1167575,7 @@
       "continent": "Africa",
       "region": "Eastern Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "9.170.96.0",
@@ -1167851,7 +1167851,7 @@
       "continent": "Africa",
       "region": "Southern Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.178.18.0",
@@ -1182406,7 +1182406,7 @@
       "continent": "Asia",
       "region": "Eastern Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.11.0.0",
@@ -1197976,7 +1197976,7 @@
       "continent": "Africa",
       "region": "Middle Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "9.170.68.0",
@@ -1198258,7 +1198258,7 @@
       "continent": "Europe",
       "region": "Southern Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.178.22.0",
@@ -1232938,7 +1232938,7 @@
       "continent": "Asia",
       "region": "Southern Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "5.62.39.0",
@@ -1233658,7 +1233658,7 @@
       "continent": "Africa",
       "region": "Northern Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "9.170.92.0",
@@ -1233964,7 +1233964,7 @@
       "continent": "Americas",
       "region": "South America",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "45.68.20.0",
@@ -1234132,7 +1234132,7 @@
       "continent": "Europe",
       "region": "Northern Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.178.93.0",
@@ -1258126,7 +1258126,7 @@
       "continent": "Europe",
       "region": "Western Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.178.21.0",
@@ -1280914,7 +1280914,7 @@
       "continent": "Asia",
       "region": "Western Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "5.0.0.0",
@@ -1282198,7 +1282198,7 @@
       "continent": "Africa",
       "region": "Middle Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "57.82.64.0",
@@ -1291829,7 +1291829,7 @@
       "continent": "Asia",
       "region": "Central Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "5.34.242.0",
@@ -1292531,7 +1292531,7 @@
       "continent": "Africa",
       "region": "Eastern Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.17.250.0",
@@ -1294115,7 +1294115,7 @@
       "continent": "Asia",
       "region": "South-Eastern Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.0.128.0",
@@ -1303775,7 +1303775,7 @@
       "continent": "Asia",
       "region": "South-Eastern Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "14.137.33.0",
@@ -1304033,7 +1304033,7 @@
       "continent": "Africa",
       "region": "Western Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "41.78.136.0",
@@ -1304255,7 +1304255,7 @@
       "continent": "Oceania",
       "region": "Polynesia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "43.255.148.0",
@@ -1304363,7 +1304363,7 @@
       "continent": "Americas",
       "region": "Caribbean",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "23.3.72.0",
@@ -1304861,7 +1304861,7 @@
       "continent": "Africa",
       "region": "Northern Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "9.170.150.0",
@@ -1305239,7 +1305239,7 @@
       "continent": "Asia",
       "region": "Central Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "57.90.150.0",
@@ -1305491,7 +1305491,7 @@
       "continent": "Oceania",
       "region": "Polynesia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "14.137.42.0",
@@ -1305545,7 +1305545,7 @@
       "continent": "Asia",
       "region": "Western Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.17.132.0",
@@ -1321883,7 +1321883,7 @@
       "continent": "Africa",
       "region": "Eastern Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.17.248.0",
@@ -1322855,7 +1322855,7 @@
       "continent": "Europe",
       "region": "Eastern Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.19.188.0",
@@ -1343843,7 +1343843,7 @@
       "continent": "Asia",
       "region": "Western Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.178.20.0",
@@ -1352153,7 +1352153,7 @@
       "continent": "Europe",
       "region": "Northern Europe",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.178.94.0",
@@ -1459259,7 +1459259,7 @@
       "continent": "Americas",
       "region": "North America",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "8.8.0.0",
@@ -1735686,7 +1735686,7 @@
       "continent": "Americas",
       "region": "South America",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "23.208.208.0",
@@ -1736382,7 +1736382,7 @@
       "continent": "Asia",
       "region": "Central Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.57.149.0",
@@ -1738548,7 +1738548,7 @@
       "continent": "Oceania",
       "region": "Melanesia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "14.137.37.0",
@@ -1738800,7 +1738800,7 @@
       "continent": "Americas",
       "region": "South America",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "2.59.192.0",
@@ -1742256,7 +1742256,7 @@
       "continent": "Asia",
       "region": "South-Eastern Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "1.52.0.0",
@@ -1751339,7 +1751339,7 @@
       "continent": "Asia",
       "region": "Western Asia",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "5.100.160.0",
@@ -1751609,7 +1751609,7 @@
       "continent": "Africa",
       "region": "Eastern Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "5.11.12.0",
@@ -1752161,7 +1752161,7 @@
       "continent": "Africa",
       "region": "Eastern Africa",
       "independent": true,
-      "unMember": true,
+      "unMember": false,
       "ipRanges": [
         {
           "startIp": "5.252.184.0",
